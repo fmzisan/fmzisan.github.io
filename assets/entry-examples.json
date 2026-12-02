@@ -1,0 +1,89 @@
+[
+  {
+    "id": "qcar-lab-example",
+    "title": "Autonomous Vehicle Testbed",
+    "category": "lab",
+    "date": "2026-12-01",
+    "summary": "Replace with a short description of your experiment.",
+    "description": "Replace with approved details.",
+    "cover": "assets/showcase/qcar/cover.jpg",
+    "coverAlt": "Description of cover photo",
+    "tags": [
+      "Quanser QCar",
+      "Experiments"
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/showcase/qcar/photo1.jpg",
+        "alt": "Describe photo",
+        "caption": "Describe the experimental setup."
+      },
+      {
+        "type": "image",
+        "src": "assets/showcase/qcar/photo2.jpg",
+        "alt": "Describe photo",
+        "caption": "Describe the experiment."
+      }
+    ],
+    "links": []
+  },
+  {
+    "id": "traffic-simulation-example",
+    "title": "Traffic Simulation Demonstration",
+    "category": "simulations",
+    "date": "2026-12-01",
+    "summary": "Replace with your simulation description.",
+    "cover": "assets/showcase/traffic/cover.jpg",
+    "tags": [
+      "SUMO",
+      "Python"
+    ],
+    "media": [
+      {
+        "type": "video",
+        "src": "assets/showcase/traffic/demo.mp4",
+        "poster": "assets/showcase/traffic/cover.jpg",
+        "caption": "Simulation demonstration"
+      },
+      {
+        "type": "interactive",
+        "src": "assets/showcase/traffic/demo.html",
+        "caption": "Optional interactive model (remove if unused)"
+      }
+    ],
+    "links": []
+  },
+  {
+    "id": "visualization-example",
+    "title": "Traffic Flow Visualization",
+    "category": "visualizations",
+    "date": "2026-12-01",
+    "summary": "Replace with your figure description.",
+    "cover": "assets/showcase/figures/figure.png",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/showcase/figures/figure.png",
+        "alt": "Describe the figure",
+        "caption": "Explain what the axes and colors represent."
+      }
+    ],
+    "links": []
+  },
+  {
+    "id": "video-example",
+    "title": "Research Presentation",
+    "category": "videos",
+    "date": "2026-12-01",
+    "summary": "Replace with your video description.",
+    "media": [
+      {
+        "type": "youtube",
+        "videoId": "REPLACE_ME",
+        "caption": "Recorded research presentation"
+      }
+    ],
+    "links": []
+  }
+]

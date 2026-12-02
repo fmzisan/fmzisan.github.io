@@ -9,6 +9,13 @@
   setTheme(doc.dataset.theme === 'dark' ? 'dark' : 'light');
   theme?.addEventListener('click', () => setTheme(doc.dataset.theme === 'dark' ? 'light' : 'dark'));
   const menu = document.querySelector('.menu'), nav = document.querySelector('#nav');
+  if (nav && !nav.querySelector('a[href="showcase.html"]')) {
+    const link = document.createElement('a'); link.href = 'showcase.html'; link.textContent = 'Research Showcase';
+    if (/showcase(?:-item)?\.html$/.test(location.pathname)) link.setAttribute('aria-current','page');
+    const projects = nav.querySelector('a[href="projects.html"]');
+    if (projects) projects.after(link); else nav.append(link);
+    nav.style.flexWrap = 'wrap';
+  }
   menu?.addEventListener('click', () => {const open = nav.classList.toggle('open');menu.setAttribute('aria-expanded', String(open));});
   const year = document.getElementById('year'); if (year) year.textContent = new Date().getFullYear();
   // Place your updated CV at assets/cv.pdf. The public page enables PDF controls automatically.
