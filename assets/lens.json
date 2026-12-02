@@ -1,1 +1,61 @@
-[]
+[
+  {
+    "id": "moments-through-my-lens",
+    "title": "Moments Through My Lens",
+    "category": "photography",
+    "summary": "A collection of landscapes, nature, architecture and everyday moments.",
+    "cover": "assets/media/first-collection/FB_IMG_1679837522381-01.jpeg",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/FB_IMG_1679837522381-01.jpeg",
+        "caption": "Open fields beneath a colorful sky"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/IMG_20190123_073619-EFFECTS.jpg",
+        "caption": "Sunlight through the trees"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/IMG_20201211_072627.jpg",
+        "caption": "A misty morning"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/IMG_20201211_144315.jpg",
+        "caption": "Traditional architecture"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/IMG20220718155559-01.jpeg",
+        "caption": "A small detail of nature"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/IMG20221010131415-01.jpeg",
+        "caption": "Greenery beneath a blue sky"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/IMG20221217073848-01.jpeg",
+        "caption": "A quiet moment in nature"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/IMG20221217100152-01.jpeg",
+        "caption": "A peaceful green landscape"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/PSX_20220301_062851.jpg",
+        "caption": "A flower in the foreground"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/first-collection/PSX_20221117_211336.jpg",
+        "caption": "Silhouettes against a golden sky"
+      }
+    ]
+  },
+  ]
