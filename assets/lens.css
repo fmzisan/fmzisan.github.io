@@ -12,7 +12,7 @@
 
 
 /* Natural-ratio photo gallery: no letterboxing, no stretched cards.
-   Mixed media entries keep full-width video rows. */
+   Mixed media travel and story entries keep full-width video rows. */
 .lens-media-grid { align-items: start; }
 .lens-media-grid figure:not(.wide) {
   background: transparent;
@@ -56,3 +56,12 @@
 @media (max-width: 480px) {
   .lens-media-grid:not(:has(> figure.wide)) { column-count: 1; }
 }
+
+/* Videography collections use the same natural-ratio masonry as photography. */
+.lens-media-grid.lens-video-gallery { display:block; column-count:3; column-gap:18px; }
+.lens-video-gallery > figure { display:inline-block; vertical-align:top; width:100%; break-inside:avoid; margin:0 0 20px; background:transparent; border:0; border-radius:0; overflow:visible; }
+.lens-video-gallery iframe, .lens-video-gallery video { display:block; width:100%; height:auto; max-height:none; border:0; border-radius:7px; background:#111; }
+.lens-video-gallery iframe { aspect-ratio:16/9; }
+.lens-video-gallery figcaption { padding:8px 1px 0; font-size:13px; line-height:1.5; }
+@media(max-width:1000px){.lens-media-grid.lens-video-gallery{column-count:2}}
+@media(max-width:480px){.lens-media-grid.lens-video-gallery{column-count:1}}
