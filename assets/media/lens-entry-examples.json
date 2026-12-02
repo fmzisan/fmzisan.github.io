@@ -1,0 +1,74 @@
+[
+  {
+    "id": "my-photo-album",
+    "title": "My Photo Album",
+    "category": "photography",
+    "date": "2026-12-02",
+    "location": "Add location",
+    "summary": "Write a short introduction.",
+    "cover": "assets/media/my-photo-album/cover.jpg",
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/media/my-photo-album/cover.jpg",
+        "caption": "First photograph"
+      },
+      {
+        "type": "image",
+        "src": "assets/media/my-photo-album/photo2.jpg",
+        "caption": "Second photograph"
+      }
+    ]
+  },
+  {
+    "id": "my-short-film",
+    "title": "My Short Film",
+    "category": "videography",
+    "date": "2026-12-02",
+    "summary": "Describe your video.",
+    "media": [
+      {
+        "type": "video",
+        "src": "assets/media/my-short-film/video.mp4",
+        "poster": "assets/media/my-short-film/cover.jpg",
+        "caption": "My short film"
+      }
+    ]
+  },
+  {
+    "id": "my-travel-diary",
+    "title": "My Travel Diary",
+    "category": "travel",
+    "date": "2026-12-02",
+    "location": "Add destination",
+    "summary": "Introduce the trip.",
+    "story": [
+      "Write your first paragraph.",
+      "Write your second paragraph."
+    ],
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/media/my-travel-diary/photo1.jpg",
+        "caption": "A moment from the trip"
+      },
+      {
+        "type": "youtube",
+        "videoId": "YOUR_ID_HERE",
+        "caption": "Travel video (replace with actual 11-character YouTube ID)"
+      }
+    ]
+  },
+  {
+    "id": "my-story",
+    "title": "My Story",
+    "category": "stories",
+    "date": "2026-12-02",
+    "summary": "Introduce the story.",
+    "story": [
+      "Write your story here.",
+      "Add another paragraph here."
+    ],
+    "media": []
+  }
+]
