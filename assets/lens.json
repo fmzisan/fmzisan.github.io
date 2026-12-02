@@ -62,8 +62,9 @@
     "id": "life-in-motion",
     "title": "Life in Motion",
     "category": "videography",
-    "summary": "Fragments of life, fleeting moments, and the poetry of ordinary days.",
     "location": "Bangladesh",
+    "summary": "Fragments of life and the poetry of fleeting moments.",
+    "cover": "assets/media/life-in-motion-cover.png",
     "media": [
       {
         "type": "youtube",
