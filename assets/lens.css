@@ -9,3 +9,50 @@
 .lens-entry-cover{display:block;width:100%;max-height:550px;object-fit:contain;background:var(--soft);border-radius:10px;margin:20px 0}.lens-story-copy{max-width:780px;margin:24px auto;line-height:1.85;white-space:pre-wrap;overflow-wrap:anywhere}.lens-story-copy p{margin-bottom:1.1em}.lens-media-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:25px 0}.lens-media-grid figure{margin:0;min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}.lens-media-grid figure.wide{grid-column:1/-1}.lens-media-grid img,.lens-media-grid video,.lens-media-grid iframe{display:block;width:100%;border:0;background:var(--soft)}.lens-media-grid img{height:auto;max-height:520px;object-fit:contain}.lens-media-grid video{max-height:680px}.lens-media-grid iframe{aspect-ratio:16/9}.lens-media-grid figcaption{font-size:14px;color:var(--muted);padding:12px 15px}.lens-image-open{display:block;width:100%;border:0;padding:0;background:transparent;cursor:zoom-in}
 #lens-lightbox{width:min(94vw,1080px);max-height:94vh;overflow:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:15px}#lens-lightbox::backdrop{background:#000c}#lens-lightbox img{display:block;max-width:100%;max-height:67vh;margin:12px auto;object-fit:contain}#lens-caption{text-align:center;margin:6px 0 12px}.lens-light-controls{display:flex;align-items:center;justify-content:space-between;gap:8px}.lens-light-controls button{cursor:pointer}.lens-light-controls button:disabled{opacity:.45;cursor:default}#lens-photo-count{font-size:13px;color:var(--muted)}.lens-links{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}.lens-error{color:var(--muted)}
 @media(max-width:700px){.lens-media-grid{grid-template-columns:1fr}.lens-placeholder{min-height:110px}.lens-results{align-items:flex-start}.lens-entry .card-body{padding:16px}.lens-gallery .lens-filters{justify-content:flex-start;gap:6px}.lens-filter{font-size:12px;padding:7px 11px}#lens-lightbox img{max-height:57vh}}
+
+
+/* Natural-ratio photo gallery: no letterboxing, no stretched cards.
+   Mixed media entries keep full-width video rows. */
+.lens-media-grid { align-items: start; }
+.lens-media-grid figure:not(.wide) {
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  overflow: visible;
+}
+.lens-media-grid .lens-image-open {
+  border-radius: 7px;
+  overflow: hidden;
+  background: transparent;
+}
+.lens-media-grid .lens-image-open img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+  object-fit: contain;
+  background: transparent;
+}
+.lens-media-grid figure:not(.wide) figcaption {
+  padding: 8px 1px 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+/* Photo-only entries use responsive masonry columns. */
+.lens-media-grid:not(:has(> figure.wide)) {
+  display: block;
+  column-count: 3;
+  column-gap: 18px;
+}
+.lens-media-grid:not(:has(> figure.wide)) > figure {
+  display: inline-block;
+  width: 100%;
+  vertical-align: top;
+  break-inside: avoid;
+  margin: 0 0 20px;
+}
+@media (max-width: 1000px) {
+  .lens-media-grid:not(:has(> figure.wide)) { column-count: 2; }
+}
+@media (max-width: 480px) {
+  .lens-media-grid:not(:has(> figure.wide)) { column-count: 1; }
+}
