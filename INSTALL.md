@@ -1,0 +1,3 @@
+# Research Showcase update
+
+Copy `showcase.html` and `showcase-item.html` to the root of your current site. Merge `assets/` into your current assets folder, replacing only `site.js`. This updated shared script adds the new navigation tab to all existing pages and preserves the original theme, mobile menu, footer and CV logic. If you have edited site.js yourself, merge the new navigation block instead of overwriting. Do not delete your existing CSS, CV, headshot, or other files. Upload the new files and commit them to the branch used by GitHub Pages. See assets/showcase/README.md for adding entries. All links are relative, compatible with a root or project Pages address.
