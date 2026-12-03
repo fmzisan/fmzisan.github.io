@@ -69,27 +69,27 @@
       {
         "type": "youtube",
         "videoId": "yHID1WWe1Bo",
-        "caption": "Where the land meets the water, life moves at its own pace."
+        "caption": "Somewhere in Bangladesh."
       },
       {
         "type": "youtube",
         "videoId": "bczsA0EnUDk",
-        "caption": "The quiet poetry of a Sylhet morning."
-      },
-      {
-        "type": "youtube",
-        "videoId": "nnnPOLyOmug",
-        "caption": "Khulna, in its quietest hour."
-      },
-      {
-        "type": "youtube",
-        "videoId": "zXfKzGyzGoo",
         "caption": "The beauty of a world that never learned to hurry."
       },
       {
         "type": "youtube",
-        "videoId": "SpvU0QNFKMA",
+        "videoId": "nnnPOLyOmug",
         "caption": "Where the river carries stories untold."
+      },
+      {
+        "type": "youtube",
+        "videoId": "zXfKzGyzGoo",
+        "caption": "The quiet poetry of a Sylhet morning."
+      },
+      {
+        "type": "youtube",
+        "videoId": "SpvU0QNFKMA",
+        "caption": "The softer side of campus life."
       },
       {
         "type": "youtube",
@@ -99,7 +99,7 @@
       {
         "type": "youtube",
         "videoId": "4AgamFmRTCk",
-        "caption": "The softer side of campus life."
+        "caption": "Khulna, in its quietest hour."
       }
     ]
   }
